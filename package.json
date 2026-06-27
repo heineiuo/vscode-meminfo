@@ -1,0 +1,45 @@
+{
+  "name": "vscode-meminfo",
+  "displayName": "meminfo",
+  "icon": "vscode-meminfo.png",
+  "description": "Android memory info monitor via adb dumpsys meminfo",
+  "version": "0.1.2",
+  "publisher": "heineiuo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heineiuo/vscode-meminfo"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "meminfo-container",
+          "title": "meminfo",
+          "icon": "$(pulse)"
+        }
+      ]
+    },
+    "views": {
+      "meminfo-container": [
+        {
+          "type": "webview",
+          "id": "meminfo.sidebar",
+          "name": "Memory Monitor"
+        }
+      ]
+    }
+  },
+  "devDependencies": {
+    "chart.js": "^4.5.1",
+    "html2canvas": "^1.4.1"
+  }
+}
